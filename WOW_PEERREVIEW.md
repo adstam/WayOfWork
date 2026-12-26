@@ -71,7 +71,7 @@ Een peer review vervangt geen van de andere controles.
 | `WAYOFWORK.md` en alle `WOW_*.md` | Verplicht | De reviewer leest eerst de WoW en past de uitgangspunten toe. |
 | `ARCHITECTURE.md` en `ARCHITECTURE_APPENDIX.md` | Verplicht | Bestandsinventaris en ADR's om bevindingen aan te toetsen. |
 | `CHANGELOG_INTERN.md` | Verplicht | Historie, AI-regels en sprintresultaten. |
-| `ROADMAP_INTERN.md` | Indien aanwezig | Reeds uitgestelde en geaccepteerde risico's. |
+| `PRODUCT_BACKLOG.md` | Indien aanwezig | Reeds uitgestelde punten en afgehandelde items (inclusief verwijzingen naar geaccepteerde risico's in `ARCHITECTURE_APPENDIX.md`). |
 | `NEXT_INCREMENT.md` | Niet vereist | Beschrijft meestal een klein deel van de code en is daarom geen basis voor een review. |
 | `JOOMLA_NOTES.md` | Indien aanwezig | Eerder opgedane Joomla-kennis. |
 | Eerdere peer-reviewrapporten | Indien aanwezig | Voorkomt dat gesloten punten opnieuw worden gemeld. |
@@ -317,9 +317,10 @@ De opdrachtgever beslist per bevinding of beslispunt en legt dat vast, bij voork
 
 | ID | Besluit | Vastgelegd in | Datum |
 |---|---|---|---|
-| <ID> | Uitvoeren / Uitstellen / Geaccepteerd risico / Afgewezen | Sprint, ADR, `ROADMAP_INTERN.md` of `NEXT_INCREMENT.md` | |
+| <ID> | Uitvoeren / Uitstellen / Geaccepteerd risico / Afgewezen | Sprint, ADR, `PRODUCT_BACKLOG.md`, `ARCHITECTURE_APPENDIX.md` of `NEXT_INCREMENT.md` | |
 
-- *Uitstellen* en *Geaccepteerd risico* komen in `ROADMAP_INTERN.md` (`WOW_SECURITY.md`, `WOW_AI_GOVERNANCE.md`, hoofdstuk 6).
+- *Uitstellen* komt als open item in `PRODUCT_BACKLOG.md`.
+- *Geaccepteerd risico*: inhoudelijke afweging in `ARCHITECTURE_APPENDIX.md`, met een verwijzing onder *Afgehandeld* in `PRODUCT_BACKLOG.md` (`WOW_SECURITY.md`, `WOW_AI_GOVERNANCE.md`, hoofdstuk 6).
 - Een besluit dat de architectuur wijzigt, wordt een ADR volgens `WOW_ARCHITECTUURTOETS.md`.
 
 ### 10.3 Registratie

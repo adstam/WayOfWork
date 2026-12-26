@@ -115,7 +115,7 @@ Een sprint wordt afgewezen met een korte reden. De reden wordt gekoppeld aan een
 
 1. De AI legt zijn bezwaar kort en onderbouwd voor, met het risico en een alternatief.
 2. De opdrachtgever beslist. Voor de volgorde van afwegen zie "Besluitvolgorde" in de kern.
-3. Neemt de opdrachtgever een besluit dat de AI een architectuur- of securityrisico vindt, dan wordt dat vastgelegd: bij architectuur als ADR (met het gesignaleerde bezwaar onder "Consequenties"), bij security als bewust geaccepteerd risico in `CHANGELOG_INTERN.md` of `ROADMAP_INTERN.md`.
+3. Neemt de opdrachtgever een besluit dat de AI een architectuur- of securityrisico vindt, dan wordt dat vastgelegd: bij architectuur als ADR (met het gesignaleerde bezwaar onder "Consequenties"), bij security met de inhoudelijke afweging als bewust geaccepteerd risico in `ARCHITECTURE_APPENDIX.md`, plus een verwijzing onder *Afgehandeld* in `PRODUCT_BACKLOG.md` (en kort in `CHANGELOG_INTERN.md`).
 4. Daarna voert de AI het besluit uit, behalve wanneer dat in strijd is met de harde regels over data of security, die niet door een sprintbesluit worden opgeheven.
 
 ### Fout ontdekt na acceptatie
@@ -192,3 +192,4 @@ Een peer review (zie `WOW_PEERREVIEW.md`) mag samenvallen met dit evaluatiemomen
 | 2.0 | 2026-12-01 | Opsplitsing in kern en detaildocumenten; toevoeging van AI-governance. |
 | 2.1 | 2026-12-06 | Addendum-regeling toegevoegd aan ADR-afspraken in `WOW_ARCHITECTUURTOETS.md`. |
 | 2.2 | 2026-12-23 | Toevoeging van `WOW_PEERREVIEW.md` en de sectie Peer review in de kern; kleine aanvullingen in `WOW_DOCUMENTATIE.md`, `WOW_AI_GOVERNANCE.md` en `WOW_SECURITY.md`. |
+| 2.3 | 2026-12-26 | `ROADMAP_INTERN.md` vervangen door `PRODUCT_BACKLOG.md` (drie gelijke tabellen: *Gepland*, *Open*, *Afgehandeld*; status `Geprioriteerd` verwijderd en prioriteit losgekoppeld; kolom `Type` toegevoegd, `Locatie / Ref` verwijderd; inhoudelijke afweging van geaccepteerde risico's naar `ARCHITECTURE_APPENDIX.md`) en `VOORBEELD_ROADMAP_INTERN.md` vervangen door `VOORBEELD_PRODUCT_BACKLOG.md`. |

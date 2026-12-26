@@ -23,7 +23,7 @@ Op basis van de sprint, door de architect bepaald (zie [Triggertabel](#triggerta
 
 - `ARCHITECTURE_APPENDIX.md` (bestandsinventaris en ADR-index; volledige ADR's alleen wanneer relevant)
 - `README.md` (alleen bij reeds gepubliceerde projecten)
-- `ROADMAP_INTERN.md` (alleen indien van toepassing)
+- `PRODUCT_BACKLOG.md` (alleen indien van toepassing)
 - de relevante `WOW_*.md`- en `JOOMLA_NOTES.md`-documenten
 
 De projectdocumentatie is de bron van waarheid. Eerdere gesprekken, aannames en algemene AI-kennis zijn hieraan ondergeschikt.
@@ -112,7 +112,7 @@ Naast de sprintcyclus kan een **peer review** plaatsvinden: een onafhankelijke b
 - **Wie:** bij voorkeur een andere tool of een ander model dan waarmee de code is gebouwd, of minimaal een nieuwe chat met alleen de projectdocumentatie als bron. De reviewer wijzigt niets (harde regels 1 en 3).
 - **Hoe:** zie `WOW_PEERREVIEW.md`. De reviewer leest eerst de WoW en de architectuurdocumentatie, werkt in delen en geeft elke bevinding een ernst en een bewijsstatus (bevestigd, aanname of niet geverifieerd).
 - **Resultaat:** een rapport met bevindingen, een conflictcontrole van de voorgestelde oplossingen, een volgorde van uitvoering en beslispunten voor de opdrachtgever.
-- **Opvolging:** de opdrachtgever beslist per bevinding. Wat wordt uitgevoerd, doorloopt als gewone sprint de ontwikkelvolgorde, met architectuurtoets. Wat wordt uitgesteld of geaccepteerd, komt in `ROADMAP_INTERN.md`. Een architectuurwijziging wordt een ADR.
+- **Opvolging:** de opdrachtgever beslist per bevinding. Wat wordt uitgevoerd, doorloopt als gewone sprint de ontwikkelvolgorde, met architectuurtoets. Wat wordt uitgesteld, komt als open item in `PRODUCT_BACKLOG.md`. Een geaccepteerd risico krijgt de inhoudelijke afweging in `ARCHITECTURE_APPENDIX.md` en een verwijzing onder *Afgehandeld* in `PRODUCT_BACKLOG.md`. Een architectuurwijziging wordt een ADR.
 
 ---
 

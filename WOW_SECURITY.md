@@ -64,4 +64,4 @@ Bij een peer review dient deze checklist als vraaglijst per onderdeel van de cod
 
 **Open risico's:** _<geen | beschrijving, door opdrachtgever geaccepteerd op <datum>>_
 
-Een geaccepteerd risico dat wordt uitgesteld, komt in `ROADMAP_INTERN.md`.
+Een uitgesteld securitypunt komt als open item in `PRODUCT_BACKLOG.md`. Bij een definitief geaccepteerd risico wordt de inhoudelijke afweging vastgelegd in `ARCHITECTURE_APPENDIX.md`, met een verwijzing onder *Afgehandeld* in `PRODUCT_BACKLOG.md`.

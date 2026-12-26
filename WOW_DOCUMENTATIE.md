@@ -31,13 +31,13 @@
 | Bestand | Status | Doel |
 |---|---|---|
 | `ARCHITECTURE.md` | Verplicht | Softwarearchitectuur, ontwerpprincipes en verantwoordelijkheden van de component. |
-| `ARCHITECTURE_APPENDIX.md` | Verplicht | Actuele implementatie: inventaris van bestanden, verantwoordelijkheden, afhankelijkheden, status en bekende toekomstige wijzigingen, plus het hoofdstuk Architecture Decision Records (ADR's) met een genummerde inhoudsopgave. Vormt samen met `ARCHITECTURE.md` de architectuurdocumentatie. |
+| `ARCHITECTURE_APPENDIX.md` | Verplicht | Actuele implementatie: inventaris van bestanden, verantwoordelijkheden, afhankelijkheden, status en bekende toekomstige wijzigingen, plus het hoofdstuk Architecture Decision Records (ADR's) met een genummerde inhoudsopgave en de inhoudelijke afweging van geaccepteerde risico's. Vormt samen met `ARCHITECTURE.md` de architectuurdocumentatie. |
 | `CHANGELOG_INTERN.md` | Verplicht | Alle functionele en technische wijzigingen tijdens de ontwikkeling, inclusief AI-registratie en sprintresultaat. Alleen voor het ontwikkelteam, niet openbaar. |
 | `NEXT_INCREMENT.md` | Verplicht | Doel, scope en achtergrond van de eerstvolgende sprint, de verwachte werkzaamheden en eventuele aanvullende bestanden die nodig zijn. |
 | `CHANGELOG.md` | Vanaf v1.0.0 | Release notes op hoofdlijnen voor eindgebruikers. Geen technische implementatiedetails. |
 | `README.md` | Vanaf v1.0.0 | Functionaliteit, installatie en gebruik, voor eindgebruikers. Tijdens de ontwikkelfase is `ARCHITECTURE.md` de primaire projectdocumentatie. |
 | `ROADMAP.md` | Optioneel | Verwachte toekomst van het project: geplande releases, waarschijnlijke ontwikkelingen en gebruikerswensen (User Stories). Bestaat alleen als er inhoud is. |
-| `ROADMAP_INTERN.md` | Optioneel | Bewust uitgestelde interne verbeterpunten (security, onderhoudbaarheid, performance, architectuur), inclusief geaccepteerde risico's. Niet extern gepubliceerd. |
+| `PRODUCT_BACKLOG.md` | Optioneel | Interne, geordende lijst van alle toekomstige wijzigingen (functionele wensen met korte verwijzing naar `ROADMAP.md`, technical debt, security en reviewbevindingen) en afgehandelde items (opgelost of geaccepteerd risico met verwijzing naar `ARCHITECTURE_APPENDIX.md`). De eerstvolgende sprint staat in `NEXT_INCREMENT.md`. Niet extern gepubliceerd. |
 | `README_NOTES.md` | Optioneel | Verzamelbestand voor eindgebruikersteksten die later in `README.md` terechtkomen. Alleen wanneer de tekst niet vanzelf uit de verplichte documentatie volgt. |
 | `PEERREVIEW_<jjjj-mm-dd>_<versie>.md` | Optioneel | Rapport van een peer review. Eén bestand per review, in de projectdocumentatiemap 'peerreviews' en niet in de installatie-zip. |
 
