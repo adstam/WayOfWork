@@ -24,15 +24,14 @@ Een peer review vervangt geen van de andere controles.
 
 ## 2. Wanneer
 
-| Moment | Opmerking |
+| Moment | Status / Opmerking |
 |---|---|
-| Vóór de eerste publieke release (v1.0.0) | Aanbevolen als vast moment. |
-| Na ongeveer `<n>` sprints sinds de vorige review | Voorstel voor `<n>`: 10. Mag samenvallen met het evaluatiemoment uit `WOW_AI_GOVERNANCE.md`, hoofdstuk 8. |
-| Na het afronden van een groot of risicovol onderdeel | Bijvoorbeeld rechten, bestandsverwerking, import of installatie. |
-| Na een grote architectuurwijziging | |
-| Vóór een nieuwe Joomla-major of een wijziging van de minimumversie | |
-| Na een securityincident of een gegronde zorg | Eventueel gericht op dat onderdeel. |
-| Op verzoek van de opdrachtgever | |
+| Vóór elke publicatie van een nieuwe versie (waaronder v1.0.0) | **Verplicht.** |
+| Na het afronden van een groot of risicovol onderdeel (bv. rechten, bestandsverwerking, import of installatie) | Op verzoek van de PO. |
+| Na een grote architectuurwijziging | Op verzoek van de PO. |
+| Vóór een nieuwe Joomla-major of een wijziging van de minimumversie | Op verzoek van de PO. |
+| Na een securityincident of een gegronde zorg | Op verzoek van de PO, eventueel gericht op dat onderdeel. |
+| Overige momenten | De PO bepaalt het moment. |
 
 ---
 
@@ -72,7 +71,7 @@ Een peer review vervangt geen van de andere controles.
 | `ARCHITECTURE.md` en `ARCHITECTURE_APPENDIX.md` | Verplicht | Bestandsinventaris en ADR's om bevindingen aan te toetsen. |
 | `CHANGELOG_INTERN.md` | Verplicht | Historie, AI-regels en sprintresultaten. |
 | `PRODUCT_BACKLOG.md` | Indien aanwezig | Reeds uitgestelde punten en afgehandelde items (inclusief verwijzingen naar geaccepteerde risico's in `ARCHITECTURE_APPENDIX.md`). |
-| `NEXT_INCREMENT.md` | Niet vereist | Beschrijft meestal een klein deel van de code en is daarom geen basis voor een review. |
+| `NEXT_INCREMENT.md` | Niet gebruiken | Beschrijft meestal een klein deel van de code en is daarom geen basis voor een review. Kennis over toekomstige ontwikkeling kan indien nodig uit `PRODUCT_BACKLOG.md` worden gehaald. |
 | `JOOMLA_NOTES.md` | Indien aanwezig | Eerder opgedane Joomla-kennis. |
 | Eerdere peer-reviewrapporten | Indien aanwezig | Voorkomt dat gesloten punten opnieuw worden gemeld. |
 
@@ -195,7 +194,6 @@ De ernst gaat over het risico of de last voor het project zoals het nu is, niet 
 | **Hoog** | Kan zonder bijzondere rechten leiden tot onbedoelde toegang, misbruik of dataverlies, of laat het project ernstig vastlopen. |
 | **Midden** | Relevant risico of onderhoudsprobleem dat bij gebruik of verdere groei kan leiden tot schade, regressies of aanzienlijke extra kosten. |
 | **Laag** | Verbetering of hygiëne zonder direct risico. |
-| **Laag tot Midden** | Alleen wanneer de ernst afhangt van een nog niet getoetste aanname of van de omstandigheden. Benoem welke. |
 
 ### 7.2 Bewijsstatus
 
@@ -290,7 +288,7 @@ Maximaal één pagina, met:
 
 ### 9.3 Bestandsnaam en plek
 
-`PEERREVIEW_<jjjj-mm-dd>_<versie>.md`, in de projectdocumentatie. Niet in de installatie-zip. Eén bestand per review.
+`PEERREVIEW_<jjjj-mm-dd>_<versie>.md`, in de projectdocumentatie (de exacte locatie kan per project verschillen). Niet in de installatie-zip. Eén bestand per review.
 
 ---
 

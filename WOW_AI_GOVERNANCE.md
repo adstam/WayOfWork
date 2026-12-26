@@ -24,7 +24,7 @@ AI: <tool> / <model of versie, voor zover bekend> / <datum>
 | Tool | Accounttype | Training op eigen data | Gecontroleerd op |
 |---|---|---|---|
 | Google AI Studio | Gemini Helium | onbekend | 2026-12-26 |
-| Cloude | Sonnet 5.6 Medium | onbekend | 2026-12-26 |
+| Claude | Sonnet 5.6 Medium | onbekend | 2026-12-26 |
 
 ---
 
@@ -90,7 +90,7 @@ De AI geeft een onderbouwd opleveradvies. De opdrachtgever beslist. Om te voorko
 - [ ] De AI heeft gerapporteerd wat is uitgevoerd en wat niet. Alles wat nog openstaat, is door de opdrachtgever uitgevoerd.
 - [ ] Update vanaf de vorige versie geïnstalleerd; extensie opent zonder fouten.
 - [ ] De nieuwe of gewijzigde functionaliteit is zelf geprobeerd, ook met een onverwachte invoer.
-- [ ] Een korte regressiecontrole op de basisfunctionaliteit.
+- [ ] Regressiecontrole op de basisfunctionaliteit (verplicht bij een versie die bedoeld is voor publicatie).
 - [ ] De securityafweging van de AI is gelezen en bevindingen zijn afgehandeld of bewust geaccepteerd.
 
 ### Verhoogde aandacht
@@ -117,7 +117,7 @@ Een sprint wordt afgewezen met een korte reden. De reden wordt gekoppeld aan een
 1. De AI legt zijn bezwaar kort en onderbouwd voor, met het risico en een alternatief.
 2. De opdrachtgever beslist. Voor de volgorde van afwegen zie "Besluitvolgorde" in de kern.
 3. Neemt de opdrachtgever een besluit dat de AI een architectuur- of securityrisico vindt, dan wordt dat vastgelegd: bij architectuur als ADR (met het gesignaleerde bezwaar onder "Consequenties"), bij security met de inhoudelijke afweging als bewust geaccepteerd risico in `ARCHITECTURE_APPENDIX.md`, plus een verwijzing onder *Afgehandeld* in `PRODUCT_BACKLOG.md` (en kort in `CHANGELOG_INTERN.md`).
-4. Daarna voert de AI het besluit uit, behalve wanneer dat in strijd is met de harde regels over data of security, die niet door een sprintbesluit worden opgeheven.
+4. Daarna voert de AI het besluit uit. Het bewust accepteren van een restrisico is een expliciet sprintbesluit van de opdrachtgever; stilzwijgend niet behandelen of beveiligingsmaatregelen ongemeld weglaten is geen optie. De harde regels over rode data (hoofdstuk 2) worden nooit door een sprintbesluit opgeheven.
 
 ### Fout ontdekt na acceptatie
 
@@ -149,7 +149,7 @@ De projectdocumentatie, niet het gesprek, is de bron van waarheid. Daardoor kan 
 
 ## 8. Meten en evalueren
 
-Doel: zien of de werkwijze werkt, met minimale last. Per sprint wordt in `CHANGELOG_INTERN.md` één regel toegevoegd:
+Doel: zien of de werkwijze werkt, met minimale last. Per sprint wordt in `CHANGELOG_INTERN.md` onderstaand blok van drie regels toegevoegd:
 
 ```
 Resultaat: <in één keer geaccepteerd | na aanpassing geaccepteerd | afgewezen>
@@ -194,3 +194,5 @@ Een peer review (zie `WOW_PEERREVIEW.md`) mag samenvallen met dit evaluatiemomen
 | 2.1 | 2026-12-06 | Addendum-regeling toegevoegd aan ADR-afspraken in `WOW_ARCHITECTUURTOETS.md`. |
 | 2.2 | 2026-12-23 | Toevoeging van `WOW_PEERREVIEW.md` en de sectie Peer review in de kern; kleine aanvullingen in `WOW_DOCUMENTATIE.md`, `WOW_AI_GOVERNANCE.md` en `WOW_SECURITY.md`. |
 | 2.3 | 2026-12-26 | `ROADMAP_INTERN.md` vervangen door `PRODUCT_BACKLOG.md` (drie gelijke tabellen: *Gepland*, *Open*, *Afgehandeld*; status `Geprioriteerd` verwijderd en prioriteit losgekoppeld; kolom `Type` toegevoegd, `Locatie / Ref` verwijderd; inhoudelijke afweging van geaccepteerde risico's naar `ARCHITECTURE_APPENDIX.md`) en `VOORBEELD_ROADMAP_INTERN.md` vervangen door `VOORBEELD_PRODUCT_BACKLOG.md`. |
+| 2.4 | 2026-12-26 | Tegenstrijdigheden opgelost: rapportlocatie (`projectdocumentatie`), alle `WOW_*.md` verplicht bij peer review, uitzondering `NEXT_INCREMENT.md` in `AGENTS.md` en `WOW_PEERREVIEW.md`, peer review verplicht vóór elke publicatie (PO bepaalt overige momenten), expliciete duiding bewust geaccepteerd risico als sprintbesluit, `Laag tot Midden` verwijderd uit `WOW_PEERREVIEW.md` (7.1 gelijk aan 10.3), label `(toegevoegd)` verwijderd in `WOW_ARCHITECTUURTOETS.md`, zip-levering en installatie-/regressietest aangescherpt, en `VOORSTEL_WAYOFWORK_PEERREVIEW.md` verwijderd. |
+| 2.5 | 2026-12-26 | `JOOMLA_NOTES.md` opgeschoond en ingekort tot een projectonafhankelijk naslagwerk met negen geverifieerde Joomla-valkuilen (beheerd in de WoW-map); overzicht in `WAYOFWORK.md` en `WOW_DOCUMENTATIE.md` bijgewerkt. |

@@ -6,7 +6,7 @@ Dit bestand is alleen een ingang voor AI-tools die het automatisch lezen. **Het 
 
 1. `WAYOFWORK.md` (kern van de werkwijze, altijd)
 2. `ARCHITECTURE.md`
-3. `NEXT_INCREMENT.md`
+3. `NEXT_INCREMENT.md` (niet bij een peer review; kennis over toekomstige ontwikkeling kan indien nodig uit `PRODUCT_BACKLOG.md` worden gehaald)
 
 Lees verdere `WOW_*.md`-documenten alleen wanneer de Triggertabel in `WAYOFWORK.md` daarom vraagt. Is een document nodig maar niet beschikbaar, vraag er dan om in plaats van de regels te raden.
 

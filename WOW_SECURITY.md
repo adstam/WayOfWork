@@ -60,7 +60,7 @@ Bij een peer review dient deze checklist als vraaglijst per onderdeel van de cod
 | 9 | Geen geheimen of testgegevens uit productie in code of documentatie | Ja / Nee / n.v.t. | |
 | 10 | Gebruikte Joomla-API's gecontroleerd op bestaan en actualiteit | Ja / Nee / n.v.t. | |
 
-**Beoordelingswijze:** _code-inspectie / geautomatiseerde test / functionele test door opdrachtgever_ (aankruisen wat daadwerkelijk is gedaan).
+**Beoordelingswijze:** _code-inspectie / geautomatiseerde test / installatietest / functionele test / regressietest door opdrachtgever_ (aankruisen wat daadwerkelijk is gedaan).
 
 **Open risico's:** _<geen | beschrijving, door opdrachtgever geaccepteerd op <datum>>_
 

@@ -91,7 +91,7 @@ Iedere sprint doorloopt dezelfde stappen. Uitwerking: `WOW_LEVERING.md`.
 2. Sprintdoel vaststellen
 3. Gewijzigde bestanden bepalen
 4. Implementatie
-5. Nieuwe installatie-zip samenstellen (script, versienummer, backup)
+5. Test-zip samenstellen (`<extensie>_<versienummer>.zip`, door de AI-tool; bij publicatie maakt de PO zelf de zip; zie `WOW_LEVERING.md`)
 6. Installeren (in principe als update; regelmatig ook als schone installatie)
 7. Testen
 8. Opdrachtgever accepteert of verwerpt
@@ -108,7 +108,7 @@ Een peer review staat buiten deze cyclus (zie [Peer review](#peer-review)). De u
 
 Naast de sprintcyclus kan een **peer review** plaatsvinden: een onafhankelijke beoordeling van de bestaande codebase en de projectdocumentatie als geheel. Een peer review levert een rapport, geen code.
 
-- **Wanneer:** op een vooraf afgesproken moment (bijvoorbeeld vóór v1.0.0 of vóór publicatie van nieuwe versie), na een grote architectuurwijziging, bij een gegronde securityzorg of op verzoek van de opdrachtgever.
+- **Wanneer:** verplicht vóór elke publicatie van een nieuwe versie (waaronder v1.0.0). Daarbuiten bepaalt de opdrachtgever (PO) het moment, bijvoorbeeld na een grote architectuurwijziging of bij een gegronde securityzorg.
 - **Wie:** bij voorkeur een andere tool of een ander model dan waarmee de code is gebouwd, of minimaal een nieuwe chat met alleen de projectdocumentatie als bron. De reviewer wijzigt niets (harde regels 1 en 3).
 - **Hoe:** zie `WOW_PEERREVIEW.md`. De reviewer leest eerst de WoW en de architectuurdocumentatie, werkt in delen en geeft elke bevinding een ernst en een bewijsstatus (bevestigd, aanname of niet geverifieerd).
 - **Resultaat:** een rapport met bevindingen, een conflictcontrole van de voorgestelde oplossingen, een volgorde van uitvoering en beslispunten voor de opdrachtgever.
@@ -168,7 +168,7 @@ De architect bepaalt tijdens de architectuurtoets welke documenten nodig zijn. *
 | Zip samenstellen, versienummer, changelog, release | `WOW_LEVERING.md` |
 | Welke projectdocumenten bestaan, of een document aanmaken of bijwerken | `WOW_DOCUMENTATIE.md` |
 | Gegevens delen met de AI, externe code of licenties, review door opdrachtgever, meningsverschil, fout na acceptatie, tool- of modelwissel, evaluatie van de WoW | `WOW_AI_GOVERNANCE.md` |
-| Peer review van de codebase of een deel daarvan, op een afgesproken moment of op verzoek | `WOW_PEERREVIEW.md` (met `WOW_SECURITY.md` en `WOW_AI_GOVERNANCE.md`) |
+| Peer review van de codebase of een deel daarvan, vóór publicatie of op verzoek van de PO | `WOW_PEERREVIEW.md` en alle overige `WOW_*.md`-documenten |
 | Start van elke sprint | `ARCHITECTURE.md`, `NEXT_INCREMENT.md` |
 
 ---
@@ -186,3 +186,4 @@ De architect bepaalt tijdens de architectuurtoets welke documenten nodig zijn. *
 | `WOW_AI_GOVERNANCE.md` | Data, herkomst, transparantie, review, escalatie, evaluatie | Bij trigger |
 | `AGENTS.md` | Ingang voor agent-tools (verwijst naar deze kern) | Automatisch door tools |
 | `WOW_PEERREVIEW.md` | Peer review: scope, werkwijze, bevindingenformaat, consolidatie, rapport en opvolging | Bij trigger |
+| `JOOMLA_NOTES.md` | Geverifieerde Joomla-valkuilen (naslagwerk, beheerd in de WoW-map) | Bij trigger |

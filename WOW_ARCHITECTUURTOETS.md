@@ -66,7 +66,7 @@ Bevestig dat de sprint voldoet aan de uitgangspunten uit `WAYOFWORK.md`:
 - Joomla Core-conventies;
 - de bestaande architectuur blijft leidend.
 
-### 6. Security en governance (toegevoegd)
+### 6. Security en governance
 
 - Is `WOW_SECURITY.md` van toepassing? Zo ja: welke aandachtsgebieden?
 - Wordt een nieuwe afhankelijkheid geïntroduceerd? Zo ja: opdrachtgever beslist (zie `WOW_AI_GOVERNANCE.md`).

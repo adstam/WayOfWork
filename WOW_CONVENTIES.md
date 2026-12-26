@@ -80,8 +80,8 @@ Per sprint stelt de AI vast welke tests relevant zijn. Daarbij wordt onderscheid
 |---|---|
 | Code-inspectie | Lezen en beoordelen van de code, zonder uitvoering |
 | Geautomatiseerde tests | Tests die door een script of tool worden uitgevoerd |
-| Installatietests | Installeren, updaten, openen |
+| Installatietests | Installeren, updaten, openen — altijd verplicht bij iedere sprint |
 | Functionele tests | Controleren dat de functionaliteit werkt |
-| Regressietests | Controleren dat bestaande functionaliteit blijft werken |
+| Regressietests | Controleren dat bestaande functionaliteit blijft werken — verplicht bij een versie bedoeld voor publicatie |
 
 De AI rapporteert uitsluitend resultaten van tests die daadwerkelijk zijn uitgevoerd. Kan de AI een test niet uitvoeren, dan wordt dit expliciet vermeld.
