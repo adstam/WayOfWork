@@ -23,7 +23,8 @@ AI: <tool> / <model of versie, voor zover bekend> / <datum>
 
 | Tool | Accounttype | Training op eigen data | Gecontroleerd op |
 |---|---|---|---|
-| _<invullen>_ | _<invullen>_ | _aan / uit / onbekend_ | _<datum>_ |
+| Google AI Studio | Gemini Helium | onbekend | 2026-12-26 |
+| Cloude | Sonnet 5.6 Medium | onbekend | 2026-12-26 |
 
 ---
 
